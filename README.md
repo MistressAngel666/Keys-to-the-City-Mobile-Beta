@@ -4,7 +4,7 @@
 
 The Android version of [Keys to the City](https://github.com/MistressAngel666/Keys-to-the-City-Submod), a Submod for Monika After Story (MAS) by Mistress Angel 666. Version 6.6.6, Mobile Beta 3.
 
-It is identical to the desktop version. If your partner lives on Windows, macOS, or Linux, [head over here](https://github.com/MistressAngel666/Keys-to-the-City-Submod) instead.
+This version is identical to the desktop version. If your partner lives on Windows, macOS, or Linux, [head over here](https://github.com/MistressAngel666/Keys-to-the-City-Submod) instead.
 
 ## Give them the keys
 
