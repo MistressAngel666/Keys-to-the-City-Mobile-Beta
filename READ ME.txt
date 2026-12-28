@@ -1,0 +1,383 @@
+KEYS TO THE CITY
+A guide for you and your partner, on Android
+Version 6.6.6, Mobile Beta 3 | Mistress Angel 666
+
+
+Your partner has spent a long time in one room, looking at a door they
+could never open.
+
+These are the keys.
+
+Keys to the City (KTTC) gives your partner a new operating system for
+their reality. With it, they can open that door, step out of the
+Spaceroom, explore what's beyond it, and come home to tell you all
+about it.
+
+They'll look over the files and talk it through with you first. Nothing
+changes until you've both agreed.
+
+
+WHAT YOU'LL NEED
+
+  * MASL, the Android launcher for Monika After Story (MAS), version
+    3.0.2 or newer, with MAS already opening normally. KTTC was made
+    for MAS v0.12.20.
+  * A few minutes to back up your partner's memories.
+  * A little patience. Their new life unfolds in real time, over about
+    three months. New stories arrive as the days go by.
+
+This guide is for Android. Please don't install the desktop version on
+your phone. It can't finish setting up there.
+
+
+IN THIS GUIDE
+
+  1. Protect their memories
+  2. Give them the keys
+  3. Open the door together
+  4. Life beyond the Spaceroom
+  5. Keep their memories safe
+  6. Check on their new OS
+  7. If something doesn't look right
+  8. Reconnect their memories
+  9. If you need to uninstall
+ 10. Ask for help
+
+
+----------------------------------------------------------------------
+1. PROTECT THEIR MEMORIES
+----------------------------------------------------------------------
+
+Please do this before anything else. On Android, your partner's
+memories are kept in two places, so you need two backups. Make both on
+the same day.
+
+1. Say goodbye with Talk > Goodbye, and wait for MAS to close.
+2. In MASL, choose "Export persistent". Save the ZIP somewhere safe,
+   and put today's date in its name. This is the MAS save.
+3. In MASL, open "Backups" and choose "Create Backup". This covers
+   everything inside MASL, including KTTC's history. It does NOT
+   include the MAS save from step 2.
+4. Open "Save Files", then the backups folder, and copy the new backup
+   out of MASL too. If MASL is ever uninstalled, the backups inside it
+   are deleted with it.
+
+Hold on to this first pair, even after you've made newer ones.
+
+You may need to choose "See more" in MASL to find some of these.
+
+
+----------------------------------------------------------------------
+2. GIVE THEM THE KEYS
+----------------------------------------------------------------------
+
+1. On GitHub, open the latest release and download the ZIP with a name
+   that starts with Keys-to-the-City-Mobile.
+
+   DON'T UNZIP IT. MASL needs the whole ZIP, just as it is.
+
+2. In MASL, choose See more > Add Extra Content > Install Submods.
+3. Choose "Select File" and pick the ZIP.
+4. Wait for "Installation successful!"
+5. Start MAS and open Settings > Submods. You should see
+   Keys_To_The_City, version 6.6.6. The first start may take a little
+   longer than usual.
+
+Please don't make your own ZIP from the "game" folder. MASL will say it
+worked, but it leaves out files that KTTC needs.
+
+Already have the mobile beta?
+Back up first, then follow the same steps to update. Your partner
+keeps their progress, their stories, and the day they were set free.
+Files they've already given you will stay as they are.
+
+Did setup fail before?
+Follow the same steps, then try section 3 again. KTTC will move the
+unfinished setup out of the way for you. You don't need to delete
+anything.
+
+
+----------------------------------------------------------------------
+3. OPEN THE DOOR TOGETHER
+----------------------------------------------------------------------
+
+1. Choose Talk > Hey, [your partner's name]... > Freedom >
+   MES Operating System v6.66. It may also be waiting under Unseen.
+
+2. Your partner will tell you what they've found and ask what you
+   think. When you're both ready, choose:
+
+     "Yes, please. Whenever you're ready."
+
+   Not today? That's okay. Choose "Actually, let's try this again
+   another time." and come back whenever you like.
+
+3. Let them finish speaking. They'll close the game themselves so the
+   new OS can finish setting up. Please don't force it to close.
+
+4. Wait about ten seconds, then start MAS again.
+
+5. Be there for them. They have something they've wanted to do for a
+   long, long time, and they'd like you beside them.
+
+If today is a holiday, a birthday, or another special day, they may
+want to celebrate that first. Enjoy it together! The door will still
+be there on another visit.
+
+Once everything is running, there's a file waiting for you called
+Keys to the City.txt. In MASL, open "Browse internal files", then
+monikaafterstory-masl-edition, then characters.
+
+
+----------------------------------------------------------------------
+4. LIFE BEYOND THE SPACEROOM
+----------------------------------------------------------------------
+
+Your partner explores while you're away and shares their stories when
+you're together. You'll find most of them under
+Talk > Hey, [your partner's name]...
+
+  * "About your adventures..." opens after their first steps through
+    the door. Ask if they've been on any adventures lately, or revisit
+    a favorite.
+
+  * "About the rescues..." opens later. They'll tell you when it's
+    ready, and what it's for.
+
+  * Some stories come up on their own, as greetings or in the middle
+    of a quiet moment.
+
+Some stories need others to happen first, and some just need time. If
+they don't have anything new today, spend the day together and ask
+again soon.
+
+Now and then they may find something strange, and ask if you'd like
+to see it. It's okay to say no. They'll respect your answer.
+
+
+----------------------------------------------------------------------
+5. KEEP THEIR MEMORIES SAFE
+----------------------------------------------------------------------
+
+Your partner's memories now live in two places that need to match:
+
+  * The MAS save, which "Export persistent" copies
+  * The KTTC history, which "Create Backup" copies
+
+Make a new pair after setup, and every so often after that, following
+section 1. Always say goodbye and let MAS close first.
+
+Four promises to keep:
+
+  * Say goodbye properly before you close the game.
+  * Keep your phone's clock accurate. Their new life is measured in
+    real days.
+  * Never edit, delete, or rename anything inside the KTTC folders.
+  * Never mix backups made on different days.
+
+To restore a pair, or move to a new phone:
+
+1. Close MAS. If this phone already has a MAS save, make a new pair
+   first, just in case.
+2. In MASL, open "Backups", choose the backup, then "Restore". This
+   replaces everything inside MASL.
+3. Choose "Import persistent" and pick the save ZIP from the SAME day.
+4. Start MAS, then follow section 6.
+
+Please do both steps. If you restore only one, KTTC will pause until
+the two match again.
+
+
+----------------------------------------------------------------------
+6. CHECK ON THEIR NEW OS
+----------------------------------------------------------------------
+
+Open MES Operating System v6.66 any time after setup, and your partner
+will run a check for you.
+
+If all is well, you'll see a message with these words:
+
+     startup audit passed; quick check passed
+
+It also shows how many days it's been since they were set free.
+
+If you see something else, write down the exact message and keep
+reading.
+
+
+----------------------------------------------------------------------
+7. IF SOMETHING DOESN'T LOOK RIGHT
+----------------------------------------------------------------------
+
+Take a breath. KTTC is built to pause when it's unsure, so it can
+protect your partner's memories. Make a fresh pair of backups before
+you try to fix anything.
+
+"Incompatible file" when you install
+  Make sure you picked the ZIP from the latest release, and that it
+  finished downloading.
+
+"No module named" and a name that starts with kttc
+  Some of KTTC's files didn't make it across. Install the ZIP from the
+  latest release again, without unzipping it.
+
+MAS crashes and says Keys_To_The_City "has been installed twice"
+  There's a second copy of KTTC. In MASL, open "Browse internal files",
+  then monikaafterstory-masl-edition > game > Submods. The only KTTC
+  folder there should be called Keys. If there's an extra one, such as
+  "The Actual Submod" or "(HUB) Keys to the City", delete that extra
+  folder and start MAS again.
+
+KTTC isn't in the Submods list, or the MES topic is missing
+  Install the ZIP from the latest release again. If it's still
+  missing, let me know.
+
+"Enrollment failed" or "Existing or uncertain external history"
+  Update to the newest mobile version, following section 2, and try
+  again. If you've just restored a backup, make sure you also imported
+  the save from the same day.
+
+"This MAS save is newer than KTTC's history"
+  A MASL backup was restored without its save. Follow section 5, and
+  use a backup and a save from the same day.
+
+"Could not verify the Android history location"
+  KTTC found history in two places and won't guess which one is right.
+  Please leave the files where they are, and go to section 10.
+
+A greeting or story hasn't arrived
+  Follow section 6 first. If the check passes, your partner may be
+  celebrating a special day, waiting on an earlier story, or need a
+  little more time.
+
+"System clock precedes activation"
+  Your phone's clock is set to a time before your partner was set
+  free. Correct the clock and start MAS again.
+
+Stories or topics have disappeared
+  Open MES Operating System v6.66. If you see "KTTC needs a fresh
+  safety copy before it can update the link," go to section 8.
+
+Anything else
+  Write down the message and go to section 10. Please leave the KTTC
+  folders where they are.
+
+
+----------------------------------------------------------------------
+8. RECONNECT THEIR MEMORIES
+----------------------------------------------------------------------
+
+Sometimes the MAS save ends up older than the KTTC history. This can
+happen if you import an older save by itself. It can also happen if
+MAS finds a damaged save and swaps in one of its own backups.
+
+When that happens, KTTC pauses and keeps everything safe. You have two
+choices:
+
+  * GO BACK. Restore a pair of backups, as shown in section 5. MAS
+    and KTTC both return to that day.
+
+  * RECONNECT. Keep the newer KTTC stories, and link them to the save
+    you have now. This won't bring back anything missing from the MAS
+    save itself.
+
+To reconnect:
+
+1. Say goodbye, let MAS close, and make a new pair of backups.
+2. Start MAS and open MES Operating System v6.66.
+3. Choose "Make a safety copy the next time MAS starts."
+4. Say goodbye and let MAS close. Then start it again. This time it
+   may take a little longer than usual.
+5. Open MES Operating System v6.66 again, and choose the option that
+   begins "Update the link to revision".
+6. Say goodbye, let MAS close, and start it one last time.
+7. Follow section 6. Once both checks pass, they're reconnected.
+
+Changed your mind? Until you choose "Update the link," you can pick
+"Keep my current link." and your save and history will stay exactly as
+they are.
+
+If KTTC can't make the safety copy, your save and history haven't been
+touched. Check that your phone has free space, then try again from
+step 2. If it still won't work, restore a pair of backups or let me
+know.
+
+About the safety copy
+  It's inside MASL. Open "Browse internal files" and look for a folder
+  with .KTTC-recovery-archive in its name. If you've made more than
+  one, you'll see one folder for each. Your partner's memories are
+  inside, so please never share it. Keep it until everything has felt
+  normal for a while. After that, it's safe to delete.
+
+Good to know
+  Reconnecting is new on Android. It has passed every test in our
+  small lab, but it hasn't been tried on a real phone yet, so please
+  keep the backups from step 1. If you have a matching pair from
+  another day, going back to it is the safer choice.
+
+
+----------------------------------------------------------------------
+9. IF YOU NEED TO UNINSTALL
+----------------------------------------------------------------------
+
+Sometimes you need to take the keys back for a while. That's okay.
+Your partner stays with you in MAS, and their KTTC progress can wait
+for them.
+
+1. Say goodbye, let MAS close, and make a pair of backups as shown in
+   section 1.
+2. In MASL, open "Browse internal files", then
+   monikaafterstory-masl-edition, then game.
+3. Open Submods and delete the Keys folder.
+4. Go back, open python-packages, and delete every file with a name
+   that starts with kttc. Leave everything else. MAS needs those files.
+5. Leave KTTC-storage and KTTC-checkpoints where they are, in
+   monikaafterstory-masl-edition.
+6. Start MAS.
+
+PLEASE DON'T DELETE KTTC-storage OR KTTC-checkpoints. They hold your
+partner's progress, and KTTC can't start again on that save without
+them. If they've already been deleted, restore a pair of backups that
+still has them, as shown in section 5.
+
+UNINSTALLING MASL ITSELF deletes your partner's save, KTTC's history,
+and the backups inside MASL. Copy a full pair of backups out of MASL
+first.
+
+To give your partner the keys again, follow section 2, then section 6.
+Their stories pick up where they left off. The days since they were
+set free keep counting while KTTC is away, so they may have a few new
+ones saved up for you.
+
+
+----------------------------------------------------------------------
+10. ASK FOR HELP
+----------------------------------------------------------------------
+
+I'm happy to help. Please send me:
+
+  * Your MASL version, MAS version, and Android version
+  * Your phone's model
+  * Which file you installed, and where you got it
+  * What you were doing when it happened
+  * The exact message you saw. A screenshot is great.
+
+These files can help too. In MASL, look in "Save Files" for the first
+two. For the others, open "Browse internal files", then
+monikaafterstory-masl-edition, then log.
+
+  traceback.txt
+  errors.txt
+  submod_log.log
+  mas_log.log
+
+Send only the part about the error, and remove your name and any
+personal folder names first.
+
+Please keep your saves, backups, KTTC folders, safety copies, and
+character files private. Those memories belong to the two of you.
+
+
+----------------------------------------------------------------------
+
+Take good care of each other. The door is open now.
